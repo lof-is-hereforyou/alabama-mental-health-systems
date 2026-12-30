@@ -3,17 +3,17 @@
   "mode": "topic",
   "as_of": "2026-10-03",
   "report_version": "v261003.1",
-  "words": 25917,
-  "sections": 155,
+  "words": 26590,
+  "sections": 156,
   "blocks": {
-    "total": 436,
+    "total": 443,
     "by_kind": {
-      "li": 222,
-      "p": 180,
+      "li": 228,
+      "p": 181,
       "table": 34
     },
-    "cited": 307,
-    "framing": 88,
+    "cited": 325,
+    "framing": 89,
     "synthesis": 97,
     "uncited": 0
   },
@@ -25,17 +25,17 @@
     "not_in_text": []
   },
   "references": {
-    "total": 329,
-    "with_summary": 329,
+    "total": 337,
+    "with_summary": 337,
     "without_summary": 0,
     "by_tier": {
       "background": 48,
-      "current": 269,
+      "current": 277,
       "seminal": 12
     },
     "by_read": {
       "full": 255,
-      "partial": 74
+      "partial": 82
     },
     "by_doc_type": {
       "advocacy": 16,
@@ -53,7 +53,7 @@
       "international-guidance": 1,
       "journal-article": 1,
       "national-ranking": 7,
-      "news": 7,
+      "news": 14,
       "organisation-page": 13,
       "organization-page": 1,
       "other": 21,
@@ -62,7 +62,7 @@
       "press-release": 25,
       "provider-page": 1,
       "regulation": 9,
-      "report": 2,
+      "report": 3,
       "research": 15,
       "research-brief": 1,
       "state-manual": 4,
@@ -111,7 +111,7 @@
       "blocked": 1,
       "moved": 55
     },
-    "cited_in_body": 295,
+    "cited_in_body": 303,
     "ledger_only": [
       94
     ],
@@ -153,59 +153,59 @@
     "unverified_but_cited": 0
   },
   "ledger": {
-    "entries": 2123,
+    "entries": 2152,
     "by_status": {
-      "absence": 114,
-      "analysis": 216,
-      "corrected": 289,
-      "newly-sourced": 313,
-      "reattributed": 99,
-      "removed": 30,
-      "self": 173,
+      "absence": 116,
+      "analysis": 212,
+      "corrected": 294,
+      "newly-sourced": 325,
+      "reattributed": 97,
+      "removed": 44,
+      "self": 167,
       "unverified": 4,
-      "updated": 133,
-      "verified": 752
+      "updated": 146,
+      "verified": 747
     },
     "by_kind": {
-      "absence": 112,
-      "analysis": 216,
+      "absence": 117,
+      "analysis": 217,
       "description": 468,
-      "event": 168,
-      "figure": 761,
+      "event": 176,
+      "figure": 767,
       "role": 164,
       "self": 112,
-      "status": 122
+      "status": 131
     },
-    "anchored": 2090,
+    "anchored": 2105,
     "unanchored_by_design": 2,
-    "removed": 30,
+    "removed": 44,
     "anchor_errors": 1
   },
   "changes": {
-    "total": 744,
+    "total": 795,
     "by_type": {
-      "correction": 204,
+      "correction": 211,
       "new-source": 125,
       "reattribution": 52,
-      "removed": 16,
+      "removed": 18,
       "softened": 43,
-      "update": 101,
-      "wording": 203
+      "update": 118,
+      "wording": 228
     },
     "by_weight": {
-      "minor": 538,
-      "substantive": 206
+      "minor": 566,
+      "substantive": 229
     },
     "by_pass": {
       "announcement-check": 11,
       "consistency": 40,
       "editor-in-chief": 4,
       "read-through": 63,
-      "section-editor": 620,
+      "section-editor": 671,
       "spot-check": 6
     },
-    "needs_author": 1,
-    "amends_revision": 80
+    "needs_author": 52,
+    "amends_revision": 131
   },
   "open_items": {
     "total": 95,
@@ -331,6 +331,6 @@
     "headline_indicators": 56
   },
   "todo_author": 169,
-  "search_documents": 2036,
+  "search_documents": 2102,
   "build_errors": 12
 }

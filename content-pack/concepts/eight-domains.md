@@ -39,14 +39,14 @@ self_check:
   - Because the six blocks apply only to physical health.
   answer: 2
   explanation: The six blocks check whether the jobs are being done. Who benefits, and who has a say, are separate questions, and neither is among WHO's six.
-- q: 'At the end of Domain 4 you read ''ADMH plan goals touched: C1, C2, C3''. You want to quote this to a legislator. What is the accurate way to describe those codes?'
+- q: 'At the end of Domain 4 you read ''Related priorities in the ADMH Strategic Plan'', followed by a list. You want to quote this to a legislator. What is the accurate way to describe that list?'
   options:
-  - They are goal numbers printed in the Department's public strategic plan, under each of its five priorities.
-  - They are federal reporting codes that every state uses in its block-grant application.
-  - They are section numbers in the chapter of the Code of Alabama that sets up the Department.
-  - They are Little Orange Fish's own numbering; the Department's public page shows five priorities and no goal numbers.
+  - It is the Department's own statement of which parts of its plan apply to this domain.
+  - It is a list of federal reporting categories that every state uses in its block-grant application.
+  - It is a list of sections in the chapter of the Code of Alabama that sets up the Department.
+  - The priorities are the Department's; the match between them and this domain is the report's own.
   answer: 3
-  explanation: The codes come from the publisher's alignment analysis of the full plan. Cite the Department for the five priorities and the report for the goal codes.
+  explanation: Cite the Department for the five priorities and the report for the match.
 ---
 ## What it is
 
@@ -66,7 +66,7 @@ A map of functions suits Alabama because responsibility here is scattered. The D
 
 Follow one thing through the report and the design shows itself. The six crisis centers appear in Domain 3 as a service, a place that takes walk-ins and police drop-offs around the clock [12]. In Domain 2 they are a $36 million line in the General Fund [18]. Domain 5 treats them as buildings, with capital costs the state evaluator put at between $3.3 million and $12.6 million a center. Domain 6 treats them as a measurement problem, since the same evaluator could not verify the centers' diversion counts [14]. Section 10 meets them once more, as the earliest point at which someone can be steered away from jail. Five appearances, five different questions. The repetition is deliberate.
 
-Each domain is also held up against two yardsticks. One is the continuum of care: a short "Continuum lens" passage asks where, along the line from prevention to recovery, the domain is strong or thin [3]. The other is the state's own plan. The Department's Strategic Plan 2025–2028 has five priorities [40], and each domain closes with a line listing the plan goals it touches. Treat those codes, A1 to E3, with some care. They are Little Orange Fish's numbering, taken from its own analysis of the full plan document, and the Department's public page shows only the five priority headings  [40].
+Each domain is also held up against two yardsticks. One is the continuum of care: a short "Continuum lens" passage asks where, along the line from prevention to recovery, the domain is strong or thin [3]. The other is the state's own plan. The Department's Strategic Plan 2025–2028 has five priorities [40], and each domain closes with a line naming the priorities it relates to. The five priorities are the Department's; the match to each domain is the report's own.
 
 ## How this report uses it
 

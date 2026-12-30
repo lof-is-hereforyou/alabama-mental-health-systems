@@ -106,20 +106,20 @@
   - https://mh.alabama.gov/wp-content/uploads/2025/05/02-14-25-Board-of-Trustees-Meeting-Minutes-APPROVED.pdf
   - https://mh.alabama.gov/wp-content/uploads/2025/08/051625-BOT-Meeting-Minutes-APPROVED-081525.pdf
 - id: admh-strategic-plan
-  term: ADMH Strategic Plan 2025–2028 (and the goal codes A1 to E3)
+  term: ADMH Strategic Plan 2025–2028
   kind: methods
   category: framework
   variants:
   - ADMH Strategic Plan 2025–2028
   - ADMH Strategic Plan
-  - ADMH plan goals touched
+  - Related priorities in the ADMH Strategic Plan
   - ADMH's five strategic priorities
-  short: The Department's plan, built on five priorities. The codes such as A1 or B4 are this report's labels for
-    goals under each priority.
+  short: The Department's plan, built on five priorities. Each domain section names the
+    priorities it relates to.
   definition: 'The plan sets five priorities: System of Care Transformation, Child and Family Services, Workforce
     Health and Wellness, Resources, and Awareness and Knowledge [40]. The Department''s public page shows only those
-    five headings. The goal codes used in this report, A1 to E3, come from Little Orange Fish''s own alignment analysis
-    of the full plan document, not from the Department. The bed and crisis-team targets often quoted alongside the
+    five headings. The match between those priorities and the sections of this report is the
+    report''s own. The bed and crisis-team targets often quoted alongside the
     plan come from a budget presentation instead; see the five-year plan [33].'
   concept: eight-domains
   see:
@@ -5073,9 +5073,9 @@
   variants:
   - Little Orange Fish
   short: The organization that publishes this report.
-  definition: Little Orange Fish wrote and publishes the Alabama Mental Health Systems Report and plans a North
-    Alabama edition. The goal codes this report attaches to ADMH's plan (A1 to E3) come from its own alignment analysis,
-    not from the Department. It is a core partner of the North Alabama Mental Health Coalition [204], so where the
+  definition: Little Orange Fish wrote and publishes the Alabama Mental Health Systems Report and its North
+    Alabama edition. The match this report makes between its sections and ADMH's five priorities is its own,
+    not the Department's. It is a core partner of the North Alabama Mental Health Coalition [204], so where the
     report describes that coalition it is describing a body its publisher belongs to.
   concept: eight-domains
   see:

@@ -14123,3 +14123,888 @@
   amends_revision: true
   needs_author: false
   decision: pending
+- id: CH-745
+  block: B0201
+  section: d5-facilities
+  type: removed
+  weight: substantive
+  old: ' — meaning the physical capacity exists to absorb growth before new construction [14]'
+  new: ' [14]'
+  reason: The 27 percent figure is disputed by the Department, so it cannot by itself show that new construction
+    is unnecessary.
+  sources: []
+  claims:
+  - B0201.e
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-746
+  block: B0201
+  section: d5-facilities
+  type: correction
+  weight: substantive
+  old: says "most centers function at capacity most days" [14];
+  new: says "most centers function at capacity most days" [14]. The two statements have not been reconciled in any
+    published source found, so the figure does not settle whether more beds are needed;
+  reason: States both positions without a conclusion.
+  sources: []
+  claims:
+  - B0201.n3
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-747
+  block: B0222
+  section: d5-gaps-and-opportunities
+  type: correction
+  weight: substantive
+  old: '**Use the capacity already built.** Crisis-center utilization of 27 percent, as ACES measured it for FY2024
+    [14], means the first growth can come from referrals and transport, not construction.'
+  new: '**Settle how full the crisis centers are.** ACES measured average utilization at 27 percent in FY2024, and
+    the Department says most centers are at capacity most days [14]. An agreed method and a published monthly count
+    for each center would show whether the need is for more beds, more staff, or better referral and transport.'
+  reason: The earlier text drew a conclusion from one side of a disputed figure.
+  sources: []
+  claims:
+  - B0222.b
+  - B0222.a
+  - B0222.n1
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-748
+  block: B0471
+  section: cross-domain-dependency-map
+  type: correction
+  weight: substantive
+  old: Infrastructure (5) → Services (3)|Built capacity precedes use|
+  new: Infrastructure (5) → Services (3)|Facilities and beds limit what can be offered|
+  reason: Matches the evidence cited in the row.
+  sources: []
+  claims:
+  - B0471.w
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-749
+  block: B0471
+  section: cross-domain-dependency-map
+  type: removed
+  weight: substantive
+  old: ', which this report reads as capacity to absorb growth before new construction; the Department''s response'
+  new: ; the Department's response
+  reason: Conclusion rested on a disputed figure.
+  sources: []
+  claims:
+  - B0471.y
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-750
+  block: B0471
+  section: cross-domain-dependency-map
+  type: correction
+  weight: substantive
+  old: Equity (7) → Financing (2)|Coverage decides who the state pays for|
+  new: Financing (2) → Equity (7)|Coverage affects who gets care|
+  reason: The evidence in the row is about coverage affecting people, so the link runs from financing to equity.
+  sources: []
+  claims:
+  - B0471.ah
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-751
+  block: B0158
+  section: d3-gaps-and-opportunities
+  type: correction
+  weight: substantive
+  old: Beds and crisis centers have grown; step-down residential, intensive outpatient and supported housing have
+    not. The 2025 figures of 259 people in supported housing and 234 in supported employment measure the gap [42].
+  new: Hospital beds and crisis centers have grown. Supported housing reached 259 people in 2025, up from 240 in
+    2024, and supported employment 234, up from 205, in a system that served 94,410 [42] [43]. No statewide count
+    of step-down residential beds or intensive outpatient places was found.
+  reason: Supported housing and employment both rose, so "have not" grown was wrong.
+  sources:
+  - 42
+  - 43
+  claims:
+  - B0158.a
+  - B0158.b
+  - B0158.n1
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-752
+  block: B0182
+  section: d4-continuum-lens
+  type: correction
+  weight: substantive
+  old: Crisis centers and 988 have been staffed because they were funded first [135]; outpatient and children's
+    services carry the longest waits because they depend on licensed clinicians in shortage areas [34]; the forensic
+    hospital, which needs nurses and mental health technicians in Tuscaloosa [16] [135], is the system's weakest
+    link.
+  new: Crisis centers and 988 have been staffed because they were funded first [135]. Outpatient and children's
+    services depend on licensed clinicians, who are in short supply across much of the state [34]; no statewide
+    figures on waiting times were found. The forensic hospital needs nurses and mental health technicians in Tuscaloosa
+    [16] [135], and people wait in jail for its beds.
+  reason: The cited source measures shortage, not waiting times.
+  sources: []
+  claims:
+  - B0182.e
+  - B0182.c
+  - B0182.d
+  - B0182.n1
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-753
+  block: B0137
+  section: d3-crisis-response-someone-to-contact
+  type: update
+  weight: substantive
+  old: (ages 12–18)
+  new: (ages 12–18 at opening; patients as young as eight by February 2026 [330])
+  reason: The unit has widened its age range since opening.
+  sources:
+  - 330
+  claims:
+  - B0137.c
+  - B0137.n3
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-754
+  block: B0333
+  section: s9-the-department-s-children-s-system
+  type: update
+  weight: substantive
+  old: (ages 12–18) in Huntsville
+  new: (ages 12–18 at opening; patients as young as eight by February 2026 [330]) in Huntsville
+  reason: The unit has widened its age range since opening.
+  sources:
+  - 330
+  claims:
+  - B0333.k
+  - B0333.n1
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-755
+  block: B0360
+  section: s9-gaps-and-opportunities
+  type: update
+  weight: substantive
+  old: with 24 beds for ages 12–18 [41] [115] [12]
+  new: with 24 beds [41] [12]. It opened for ages 12–18 [115] and was taking patients as young as eight by February
+    2026 [330]
+  reason: The unit has widened its age range since opening.
+  sources:
+  - 330
+  claims:
+  - B0360.a
+  - B0360.n1
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-756
+  block: B0135
+  section: d3-crisis-response-someone-to-contact
+  type: correction
+  weight: substantive
+  old: up from 34,027 in FY2024;
+  new: up from 34,027 in FY2024. A table in the same annual report gives 35,118 calls for the four centers, and
+    the report does not explain the difference [16];
+  reason: The source gives two totals.
+  sources:
+  - 16
+  claims:
+  - B0135.n3
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-757
+  block: B0013
+  section: guide-why-this-report-exists
+  type: update
+  weight: minor
+  old: and a planned North Alabama regional edition built on the same template
+  new: and the [North Alabama edition](https://lof-is-hereforyou.github.io/north-alabama-mental-health-systems/)
+    built on the same template
+  reason: The regional edition now exists in draft.
+  sources: []
+  claims:
+  - B0013.c
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-758
+  block: B0046
+  section: guide-using-the-report-for-planning
+  type: update
+  weight: minor
+  old: The North Alabama edition planned to follow this report will keep the same domains and lenses, so that
+  new: The [North Alabama edition](https://lof-is-hereforyou.github.io/north-alabama-mental-health-systems/), now
+    in draft, keeps the same domains and lenses, so that
+  reason: The regional edition now exists in draft.
+  sources: []
+  claims:
+  - B0046.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-759
+  block: B0320
+  section: d8-gaps-and-opportunities
+  type: update
+  weight: minor
+  old: '**Use the regional template.** Little Orange Fish plans a North Alabama edition of this report, built on
+    the same domains, as a planning instrument for the region.'
+  new: '**Use the regional edition.** The [North Alabama edition](https://lof-is-hereforyou.github.io/north-alabama-mental-health-systems/)
+    of this report, now in draft, covers Madison and Cullman counties using the same domains.'
+  reason: The regional edition now exists in draft.
+  sources: []
+  claims:
+  - B0320.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-760
+  block: B0006
+  section: front
+  type: wording
+  weight: substantive
+  old: It contains no clinical guidance and no political advocacy; where it describes policy choices, it describes
+    them as the public record does.
+  new: It contains no clinical guidance. It takes no position on candidates, parties or pending bills. The "Gaps
+    and opportunities" sections do suggest actions, and they are the report's own reading of the evidence.
+  reason: The report does suggest actions, so the earlier statement was too broad.
+  sources: []
+  claims:
+  - B0006.d
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-761
+  block: B0040
+  section: guide-using-the-report-for-advocacy
+  type: wording
+  weight: minor
+  old: Advocacy that credits them and then shows the next gap is harder to dismiss.
+  new: A request should state what has already been done as well as what is still missing.
+  reason: Neutral wording.
+  sources: []
+  claims:
+  - B0040.b
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-762
+  block: B0309
+  section: d8-what-advocacy-has-achieved-and-where-it
+  type: wording
+  weight: substantive
+  old: Advocacy that worked by showing need now has to work by showing results — which makes Domain 6 the advocacy
+    domain.
+  new: Later budget decisions have depended more on evidence of results, which Domain 6 covers.
+  reason: Neutral wording.
+  sources: []
+  claims:
+  - B0309.i
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-763
+  block: B0083
+  section: d1-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** A1, A2, A3, A6, D1, D2'
+  new: '**Related priorities in the ADMH Strategic Plan:** System of Care Transformation; Resources [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0083.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-764
+  block: B0119
+  section: d2-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** A1, A2, A3, D1, D2, D3, D4'
+  new: '**Related priorities in the ADMH Strategic Plan:** System of Care Transformation; Resources [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0119.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-765
+  block: B0162
+  section: d3-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** A1, A2, A3, A4, A5, B3'
+  new: '**Related priorities in the ADMH Strategic Plan:** System of Care Transformation; Child and Family Services
+    [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0162.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-766
+  block: B0191
+  section: d4-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** C1, C2, C3, C4, A5'
+  new: '**Related priorities in the ADMH Strategic Plan:** System of Care Transformation; Workforce Health and Wellness
+    [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0191.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-767
+  block: B0227
+  section: d5-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** A1, A2, A6, D4'
+  new: '**Related priorities in the ADMH Strategic Plan:** System of Care Transformation; Resources [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0227.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-768
+  block: B0262
+  section: d6-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** A6, D2, D3, E2'
+  new: '**Related priorities in the ADMH Strategic Plan:** System of Care Transformation; Resources; Awareness and
+    Knowledge [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0262.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-769
+  block: B0296
+  section: d7-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** A5, B2, B3, E3'
+  new: '**Related priorities in the ADMH Strategic Plan:** System of Care Transformation; Child and Family Services;
+    Awareness and Knowledge [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0296.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-770
+  block: B0321
+  section: d8-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** E1, E2, E3, D1'
+  new: '**Related priorities in the ADMH Strategic Plan:** Resources; Awareness and Knowledge [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0321.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-771
+  block: B0363
+  section: s9-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** B1, B2, B3, B4, B5, A2, A5'
+  new: '**Related priorities in the ADMH Strategic Plan:** System of Care Transformation; Child and Family Services
+    [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0363.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-772
+  block: B0398
+  section: s10-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** A1, A2, A5, B5'
+  new: '**Related priorities in the ADMH Strategic Plan:** System of Care Transformation; Child and Family Services
+    [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0398.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-773
+  block: B0431
+  section: s11-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** A5, D4, E3'
+  new: '**Related priorities in the ADMH Strategic Plan:** System of Care Transformation; Resources; Awareness and
+    Knowledge [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0431.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-774
+  block: B0465
+  section: s12-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: '**ADMH plan goals touched:** A3, D1, D2, D3, D4'
+  new: '**Related priorities in the ADMH Strategic Plan:** System of Care Transformation; Resources [40]'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources:
+  - 40
+  claims:
+  - B0465.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-775
+  block: B0005
+  section: front
+  type: wording
+  weight: minor
+  old: which goals of the Alabama Department of Mental Health's Strategic Plan 2025–2028 it touches
+  new: which priorities of the Alabama Department of Mental Health's Strategic Plan 2025–2028 it relates to
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources: []
+  claims:
+  - B0005.f
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-776
+  block: B0039
+  section: guide-using-the-report-for-advocacy
+  type: wording
+  weight: substantive
+  old: lists the goals of the ADMH Strategic Plan 2025–2028 it touches [40] (the goal numbering is Little Orange
+    Fish's own, from its alignment analysis of the full plan). Framing a request as support for a goal the state
+    has already adopted is both accurate and effective.
+  new: names the related priorities in the ADMH Strategic Plan 2025–2028 [40]. A request can say which of the state's
+    adopted priorities it supports.
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources: []
+  claims:
+  - B0039.a
+  - B0039.b
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-777
+  block: B0061
+  section: d1-alabama-s-structures
+  type: wording
+  weight: substantive
+  old: sets five priorities [40]. (The goal numbering used in this report — A1 to E3 — follows Little Orange Fish's
+    alignment analysis of the full plan document; the Department's strategy page shows the five priority headings
+    [40].)
+  new: 'sets five priorities: System of Care Transformation, Child and Family Services, Workforce Health and Wellness,
+    Resources, and Awareness and Knowledge [40]. Each section of this report names the priorities it relates to;
+    the matching is this report''s own.'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources: []
+  claims:
+  - B0061.b
+  - B0061.c
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-778
+  block: B0079
+  section: d1-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: ' (goal B4 in this report''s numbering)'
+  new: ''
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources: []
+  claims:
+  - B0079.e
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-779
+  block: B0344
+  section: s9-juvenile-justice
+  type: wording
+  weight: minor
+  old: ' (goal B5 in this report''s numbering)'
+  new: ''
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources: []
+  claims:
+  - B0344.n
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-780
+  block: B0358
+  section: s9-gaps-and-opportunities
+  type: wording
+  weight: minor
+  old: the state plan's goal B4 (shared objectives with child-serving agencies) points
+  new: the state plan includes shared objectives with child-serving agencies, which points
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources: []
+  claims:
+  - B0358.b
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-781
+  block: B0354
+  section: s9-reading-alabama-against-selected-system
+  type: wording
+  weight: minor
+  old: '|Cross-agency coordination|ADMH goal B4 names it;'
+  new: '|Cross-agency coordination|Included in the ADMH plan, according to Little Orange Fish''s reading of the
+    full plan;'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources: []
+  claims:
+  - B0354.h
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-782
+  block: B0476
+  section: appendix-a
+  type: wording
+  weight: minor
+  old: '"Plan goals touched" lines; the A1–E3 goal numbering is Little Orange Fish''s own, from its alignment analysis
+    of the full plan; ADMH''s public strategy page shows only the five priorities'
+  new: '"Related priorities" line in each section, using the five priorities on ADMH''s public strategy page'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources: []
+  claims:
+  - B0476.n
+  - B0476.m
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-783
+  block: B0619+4
+  section: appendix-d-could-not-be-read
+  type: wording
+  weight: minor
+  old: ; the goal numbers this report uses (A1 to E3) come from Little Orange Fish's own analysis of the full plan,
+    which is not a public source.
+  new: ', so this report uses those priorities. Statements about the plan''s detailed goals rest on Little Orange
+    Fish''s reading of the full plan, which is not a public source.'
+  reason: The A1–E3 codes came from an unpublished analysis. The Department publishes five named priorities, so
+    readers can now check the match.
+  sources: []
+  claims: []
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-784
+  block: B0073
+  section: d1-legal-foundations
+  type: update
+  weight: substantive
+  old: is set for trial in November 2026 [72].
+  new: was settled on 30 November 2026 [334] [72]; the agreement takes effect on 1 January 2027 [335].
+  reason: The case settled.
+  sources:
+  - 334
+  - 335
+  claims:
+  - B0073.q
+  - B0073.n1
+  - B0073.n2
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-785
+  block: B0384
+  section: s10-intercept-4-reentry
+  type: update
+  weight: substantive
+  old: is set for trial in November 2026 after a government motion for summary judgment in September [72].
+  new: was settled on 30 November 2026, shortly before trial [334] [72]. The court approved the agreement on 4 December;
+    it takes effect on 1 January 2027 and calls for joint progress reports every four months, with no outside monitor
+    [335].
+  reason: The case settled.
+  sources:
+  - 334
+  - 335
+  claims:
+  - B0384.n
+  - B0384.o
+  - B0384.n4
+  - B0384.n5
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-786
+  block: B0384
+  section: s10-intercept-4-reentry
+  type: update
+  weight: substantive
+  old: no report of completion or of a new date was found as of 3 October 2026.
+  new: a state representative said in December 2026 that Department counsel had given April 2028 as the opening
+    date, which the Department had not confirmed [336].
+  reason: A new date was reported.
+  sources:
+  - 336
+  claims:
+  - B0384.n2
+  - B0384.n6
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-787
+  block: B0389
+  section: s10-alabama-against-the-intercepts
+  type: update
+  weight: substantive
+  old: DOJ trial Nov 2026 [72]
+  new: DOJ suit settled Nov 2026 [334]
+  reason: The case settled.
+  sources:
+  - 334
+  claims:
+  - B0389.u
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-788
+  block: B0204
+  section: d5-facilities
+  type: update
+  weight: minor
+  old: is due to be completed by 15 October 2026;
+  new: was due to be completed by 15 October 2026;
+  reason: The date has passed.
+  sources: []
+  claims:
+  - B0204.d
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-789
+  block: B0204
+  section: d5-facilities
+  type: update
+  weight: substantive
+  old: No report of completion, opening or a revised date was found as of 3 October 2026.
+  new: A state representative said in December 2026 that Department counsel had given April 2028 as the opening
+    date; the Department had not confirmed it [336].
+  reason: A new date was reported.
+  sources:
+  - 336
+  claims:
+  - B0204.n1
+  - B0204.n2
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-790
+  block: B0626
+  section: appendix-d-waiting-on-a-date
+  type: update
+  weight: minor
+  old: Whether the Elmore County prison complex was completed by its deadline of 15 October 2026 [148], which falls
+    after the review date, and whether
+  new: 'When the Elmore County prison complex will open: its deadline of 15 October 2026 [148] passed, and April
+    2028 has been reported but not confirmed by the Department [336]. Also whether'
+  reason: A new date was reported.
+  sources:
+  - 336
+  claims:
+  - B0626.a
+  - B0626.n3
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-791
+  block: B0626
+  section: appendix-d-waiting-on-a-date
+  type: wording
+  weight: minor
+  old: No report of either was found as of 3 October 2026.
+  new: No report of its opening was found as of 3 October 2026.
+  reason: Follows from the change above.
+  sources: []
+  claims: []
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-792
+  block: B0034
+  section: guide-what-the-evidence-shows-in-brief
+  type: update
+  weight: minor
+  old: On Mental Health America's youth measures Alabama ranks 50th of 51
+  new: On Mental Health America's youth measures in its 2025 edition Alabama ranked 50th of 51
+  reason: The 2026 edition is out; figures for it are in the new section.
+  sources: []
+  claims:
+  - B0034.b
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-793
+  block: B0032
+  section: guide-what-the-evidence-shows-in-brief
+  type: update
+  weight: substantive
+  old: Mental Health America ranks Alabama 51st of 51 for workforce availability, at one provider per 740 residents
+    [35].
+  new: Mental Health America ranks Alabama 51st of 51 for workforce availability, at one provider per 740 residents
+    in its 2025 edition [35] and one per 640 in its 2026 edition [337].
+  reason: The 2026 edition is out.
+  sources:
+  - 337
+  claims:
+  - B0032.n1
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-794
+  block: B0276
+  section: d7-what-the-data-show
+  type: update
+  weight: minor
+  old: Alabama ranks 50th of 51 on Mental Health America's youth measures;
+  new: Alabama ranked 50th of 51 on Mental Health America's youth measures in the 2025 edition;
+  reason: Dates the figure.
+  sources: []
+  claims:
+  - B0276.a
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-795
+  block: B0331
+  section: s9-where-alabama-stands
+  type: update
+  weight: substantive
+  old: Alabama ranks **50th of 51** on Mental Health America's composite youth measures.
+  new: Alabama ranked **50th of 51** on Mental Health America's composite youth measures in both the 2025 and 2026
+    editions [35] [337]. The figures below are from the 2025 edition; in the 2026 edition the share of youth with
+    major depression who received no treatment was 60.7 percent [337].
+  reason: The 2026 edition is out.
+  sources:
+  - 337
+  claims:
+  - B0331.a
+  - B0331.n1
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending

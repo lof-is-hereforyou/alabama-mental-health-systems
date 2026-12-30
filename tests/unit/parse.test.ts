@@ -32,10 +32,10 @@ describe('review parser: sections, blocks, markers', () => {
     expect(r.errors.join('\n')).toMatch(/block has no <!-- b: … --> id/);
     expect(r.errors.join('\n')).toMatch(/heading with no <!-- section: id -->/);
   });
-  it('parses the real report: 155 sections, every block with an id, no uncited prose', () => {
+  it('parses the real report: 156 sections, every block with an id, no uncited prose', () => {
     const r = realReview();
     expect(r.errors).toEqual([]);
-    expect(r.sections).toHaveLength(155);
+    expect(r.sections).toHaveLength(156);
     expect(r.blocks.length).toBeGreaterThan(400);
     const uncited = r.blocks.filter((b) => b.kind !== 'table' && b.words >= 25 && !b.cites.length && b.marker !== 'framing');
     expect(uncited).toEqual([]);

@@ -13,7 +13,7 @@ describe('systems graph walk on the real edges', () => {
   });
   it('walks upstream: what Services (d3) depends on', () => {
     const up = walk('d3', g.edges, 'upstream');
-    expect([...up.nodes].sort()).toEqual(['d1', 'd2', 'd4', 'd5', 'd6', 'd7', 'd8', 's10', 's11', 's12', 's9'].sort());
+    expect([...up.nodes].sort()).toEqual(['d1', 'd2', 'd4', 'd5', 'd6', 'd8', 's11', 's12', 's9'].sort());
   });
   it('walks downstream: what depends on Community (d8)', () => {
     const down = walk('d8', g.edges, 'downstream');

@@ -130,8 +130,7 @@
   section: front
   kind: self
   status: self
-  quote: Each domain section ends with a line showing which goals of the Alabama Department of Mental Health's Strategic
-    Plan 2025–2028 it touches
+  quote: which priorities of the Alabama Department of Mental Health's Strategic Plan 2025–2028 it relates to
   anchor_ok: true
   original_claim: Each domain section of the report ends with a line showing which goals of the Alabama Department
     of Mental Health's Strategic Plan 2025–2028 that domain touches.
@@ -139,7 +138,7 @@
   looked: ''
   note: 'Left unchanged for the editor-in-chief. Ruling 40: the goal numbering (A1–E3) is Little Orange Fish''s
     own, from its alignment analysis of the full plan; ADMH''s public strategy page shows only five priorities.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0005.g
   block: B0005
   section: front
@@ -195,15 +194,14 @@
   section: front
   kind: self
   status: self
-  quote: It contains no clinical guidance and no political advocacy; where it describes policy choices, it describes
-    them as the public record does
+  quote: It takes no position on candidates, parties or pending bills.
   anchor_ok: true
   original_claim: The report contains no clinical guidance and no political advocacy, and where it describes policy
     choices it describes them as the public record does.
   sources: []
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0007.a
   block: B0007
   section: front
@@ -354,15 +352,14 @@
   section: guide-why-this-report-exists
   kind: self
   status: self
-  quote: it gives a baseline against which later editions — and a planned North Alabama regional edition built on
-    the same template — can measure change
+  quote: it gives a baseline against which later editions
   anchor_ok: true
   original_claim: For the coalition, the report gives a baseline against which later editions, and a planned North
     Alabama regional edition built on the same template, can measure change.
   sources: []
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0015.a
   block: B0015
   section: guide-how-the-system-is-described
@@ -1475,6 +1472,21 @@
   looked: ''
   note: ''
   checked: '2026-10-03'
+- id: B0032.n1
+  block: B0032
+  section: guide-what-the-evidence-shows-in-brief
+  kind: figure
+  status: updated
+  quote: one per 640 in its 2026 edition
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 337
+    quote: ''
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0033.a
   block: B0033
   section: guide-what-the-evidence-shows-in-brief
@@ -1624,7 +1636,7 @@
   section: guide-what-the-evidence-shows-in-brief
   kind: figure
   status: verified
-  quote: On Mental Health America's youth measures Alabama ranks 50th of 51
+  quote: On Mental Health America's youth measures in its 2025 edition Alabama ranked 50th of 51
   anchor_ok: true
   original_claim: Alabama ranks 50th on Mental Health America's youth measures (State of Mental Health in America
     2025).
@@ -1634,7 +1646,7 @@
     locator: pp. 9-13 ranking tables
   looked: ''
   note: '''of 51'' added, as B0276.a.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0034.c
   block: B0034
   section: guide-what-the-evidence-shows-in-brief
@@ -1961,7 +1973,7 @@
   section: guide-using-the-report-for-advocacy
   kind: self
   status: self
-  quote: Every domain section lists the goals of the ADMH Strategic Plan 2025–2028 it touches
+  quote: names the related priorities in the ADMH Strategic Plan 2025–2028
   anchor_ok: true
   original_claim: Every domain section of the report lists the goals of the ADMH Strategic Plan 2025–2028 that it
     touches.
@@ -1972,13 +1984,13 @@
   looked: ''
   note: 'Ruling 40: a clause now says the goal numbering is Little Orange Fish''s own, as B0061 does. ADMH''s public
     page shows five priorities and no numbered goals.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0039.b
   block: B0039
   section: guide-using-the-report-for-advocacy
   kind: analysis
   status: analysis
-  quote: Framing a request as support for a goal the state has already adopted is both accurate and effective
+  quote: A request can say which of the state's adopted priorities it supports.
   anchor_ok: true
   original_claim: Framing an advocacy request as support for a goal the state has already adopted in its plan is
     both accurate and effective.
@@ -1986,7 +1998,7 @@
   looked: ''
   note: 'For the editor-in-chief: an advocate can check the five priorities on ADMH''s page, but not the numbered
     goals, which come from a plan document that is not public (open item already recorded under ruling 40).'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0040.a
   block: B0040
   section: guide-using-the-report-for-advocacy
@@ -2023,13 +2035,13 @@
   section: guide-using-the-report-for-advocacy
   kind: analysis
   status: analysis
-  quote: Advocacy that credits them and then shows the next gap is harder to dismiss
+  quote: A request should state what has already been done as well as what is still missing.
   anchor_ok: true
   original_claim: Advocacy that credits the state's gains and then shows the next gap is harder to dismiss.
   sources: []
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0041.a
   block: B0041
   section: guide-using-the-report-for-advocacy
@@ -2153,14 +2165,14 @@
   section: guide-using-the-report-for-planning
   kind: self
   status: self
-  quote: The North Alabama edition planned to follow this report will keep the same domains and lenses
+  quote: keeps the same domains and lenses
   anchor_ok: true
   original_claim: A North Alabama regional edition is planned to follow the statewide report and will keep the same
     domains and lenses.
   sources: []
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0048.a
   block: B0048
   section: guide-what-changed-from-the-2025-edition
@@ -2765,22 +2777,23 @@
   block: B0061
   section: d1-alabama-s-structures
   kind: self
-  status: self
-  quote: The goal numbering used in this report — A1 to E3 — follows Little Orange Fish's alignment analysis of
-    the full plan document
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: The goal numbering used in the report (A1 to E3) follows Little Orange Fish's own alignment analysis
     of the full ADMH plan document, not the Department's numbering.
   sources: []
   looked: ''
-  note: Ruling 40; see open items (the full plan document is not registered as a source).
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: The A1–E3 codes came from an unpublished analysis. The Department
+    publishes five named priorities, so readers can now check the match.'
+  checked: '2026-12-30'
 - id: B0061.c
   block: B0061
   section: d1-alabama-s-structures
   kind: description
   status: verified
-  quote: the Department's strategy page shows the five priority headings
+  quote: System of Care Transformation, Child and Family Services, Workforce Health and Wellness, Resources, and
+    Awareness and Knowledge
   anchor_ok: true
   original_claim: ADMH's strategy web page shows the five priority headings of the Strategic Plan 2025–2028.
   sources:
@@ -2790,7 +2803,7 @@
     locator: strategy page, list of five priorities
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0062.a
   block: B0062
   section: d1-alabama-s-structures
@@ -3992,19 +4005,45 @@
   block: B0073
   section: d1-legal-foundations
   kind: status
-  status: verified
-  quote: is set for trial in November 2026
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: The U.S. Department of Justice suit against the Alabama Department of Corrections is set for trial
     in November 2026.
-  sources:
-  - n: 72
-    quote: The November trial would come nearly six years after the U.S. Department of Justice sued the state in
-      December 2020.
-    locator: body
+  sources: []
   looked: ''
-  note: Status as of 3 September 2026; a pending summary-judgment motion could change it.
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: The case settled.'
+  checked: '2026-12-30'
+- id: B0073.n1
+  block: B0073
+  section: d1-legal-foundations
+  kind: event
+  status: updated
+  quote: was settled on 30 November 2026
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 334
+    quote: announced a settlement of a long-running lawsuit
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0073.n2
+  block: B0073
+  section: d1-legal-foundations
+  kind: event
+  status: updated
+  quote: the agreement takes effect on 1 January 2027
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 335
+    quote: The deal takes effect on January 1, 2027.
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0074.a
   block: B0074
   section: d1-legal-foundations
@@ -4473,8 +4512,7 @@
   section: d1-gaps-and-opportunities
   kind: description
   status: self
-  quote: According to Little Orange Fish's alignment analysis of the full plan, the ADMH plan's child-and-family
-    priority includes identifying shared objectives with child-serving agencies (goal B4 in this report's numbering)
+  quote: the ADMH plan's child-and-family priority includes identifying shared objectives with child-serving agencies
   anchor_ok: true
   original_claim: The ADMH Strategic Plan 2025–2028's child-and-family priority includes identifying shared objectives
     with child-serving agencies (goal B4 in the report's numbering).
@@ -4482,7 +4520,7 @@
   looked: ''
   note: 'Ruling 40: the public strategy page (S2) shows only the priority heading; the goal-level statement is attributed
     to Little Orange Fish''s analysis of the full plan, which is not public.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0079.f
   block: B0079
   section: d1-gaps-and-opportunities
@@ -4769,14 +4807,14 @@
   section: d1-gaps-and-opportunities
   kind: analysis
   status: analysis
-  quote: 'ADMH plan goals touched: A1, A2, A3, A6, D1, D2'
+  quote: 'Related priorities in the ADMH Strategic Plan: System of Care Transformation; Resources'
   anchor_ok: true
   original_claim: The report maps Domain 1 (governance) to ADMH Strategic Plan 2025–2028 goals A1, A2, A3, A6, D1
     and D2 (in the report's own numbering).
   sources: []
   looked: ''
   note: 'Ruling 40: the report''s own mapping, using the goal numbering of Little Orange Fish''s alignment analysis.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0085.a
   block: B0085
   section: d1-key-information-assets
@@ -7418,8 +7456,8 @@
   block: B0119
   section: d2-gaps-and-opportunities
   kind: self
-  status: self
-  quote: 'ADMH plan goals touched: A1, A2, A3, D1, D2, D3, D4.'
+  status: analysis
+  quote: 'Related priorities in the ADMH Strategic Plan: System of Care Transformation; Resources'
   anchor_ok: true
   original_claim: The report maps Domain 2 (Financing) to goals A1, A2, A3, D1, D2, D3 and D4 of the ADMH Strategic
     Plan 2025–2028.
@@ -7427,7 +7465,7 @@
   looked: ''
   note: 'Ruling 40: the A1-E3 goal numbering is from the author''s own alignment analysis of the full plan; the
     public strategy page (S2) shows only five priorities and three principles. Line kept; open item.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0121.a
   block: B0121
   section: d2-key-information-assets
@@ -8411,6 +8449,22 @@
   looked: ''
   note: Ruling 3.
   checked: '2026-10-03'
+- id: B0135.n3
+  block: B0135
+  section: d3-crisis-response-someone-to-contact
+  kind: figure
+  status: newly-sourced
+  quote: A table in the same annual report gives 35,118 calls for the four centers, and the report does not explain
+    the difference
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 16
+    quote: ''
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0136.a
   block: B0136
   section: d3-crisis-response-someone-to-contact
@@ -8606,8 +8660,8 @@
   block: B0137
   section: d3-crisis-response-someone-to-contact
   kind: figure
-  status: reattributed
-  quote: WellStone's 24-bed pediatric crisis unit (ages 12–18) in Huntsville
+  status: updated
+  quote: WellStone's 24-bed pediatric crisis unit (ages 12–18 at opening
   anchor_ok: true
   original_claim: WellStone operates a 24-bed pediatric crisis unit for ages 12–18 in Huntsville.
   sources:
@@ -8620,7 +8674,7 @@
     locator: pp. 22-23
   looked: ''
   note: Ages 12-18 are in the FY24 annual report (S108), not in S107 or S4.
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0137.d
   block: B0137
   section: d3-crisis-response-someone-to-contact
@@ -8872,6 +8926,21 @@
     Centers'' (ruling 36; Domain 3 and Section 10 editors'' notes). The budget line title is quoted as recorded
     in pass A; S31a carries the same title for FY2027.'
   checked: '2026-10-03'
+- id: B0137.n3
+  block: B0137
+  section: d3-crisis-response-someone-to-contact
+  kind: status
+  status: newly-sourced
+  quote: patients as young as eight by February 2026
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 330
+    quote: to serve patients as young as eight years old
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0138.a
   block: B0138
   section: d3-crisis-response-someone-to-contact
@@ -10764,22 +10833,23 @@
   block: B0158
   section: d3-gaps-and-opportunities
   kind: analysis
-  status: analysis
-  quote: Beds and crisis centers have grown; step-down residential, intensive outpatient and supported housing have
-    not.
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: The report's judgement is that beds and crisis centers have grown in Alabama while step-down residential,
     intensive outpatient and supported housing have not, leaving the middle of the continuum unfilled.
   sources: []
   looked: ''
-  note: ''
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: Supported housing and employment both rose, so "have not" grown was
+    wrong.'
+  checked: '2026-12-30'
 - id: B0158.b
   block: B0158
   section: d3-gaps-and-opportunities
   kind: figure
-  status: updated
-  quote: The 2025 figures of 259 people in supported housing and 234 in supported employment measure the gap
+  status: corrected
+  quote: Supported housing reached 259 people in 2025, up from 240 in 2024, and supported employment 234, up from
+    205, in a system that served 94,410
   anchor_ok: true
   original_claim: In 2024, 240 people were in supported housing and 205 in supported employment in Alabama's public
     system, which the report takes as the measure of the gap in the middle of the continuum.
@@ -10792,7 +10862,19 @@
     locator: p. 1, Alabama 2025 Mental Health National Outcome Measures (NOMS) summary table, Adult EBP Services
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
+- id: B0158.n1
+  block: B0158
+  section: d3-gaps-and-opportunities
+  kind: absence
+  status: absence
+  quote: No statewide count of step-down residential beds or intensive outpatient places was found.
+  anchor_ok: true
+  original_claim: ''
+  sources: []
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0159.a
   block: B0159
   section: d3-gaps-and-opportunities
@@ -10944,8 +11026,8 @@
   block: B0162
   section: d3-gaps-and-opportunities
   kind: self
-  status: self
-  quote: 'ADMH plan goals touched: A1, A2, A3, A4, A5, B3'
+  status: analysis
+  quote: 'Related priorities in the ADMH Strategic Plan: System of Care Transformation; Child and Family Services'
   anchor_ok: true
   original_claim: The report maps Domain 3 (Service-Delivery Continuum) to goals A1, A2, A3, A4, A5 and B3 of the
     ADMH Strategic Plan 2025–2028.
@@ -10953,7 +11035,7 @@
   looked: ''
   note: 'Ruling 40: goal numbering attributed to Little Orange Fish''s alignment analysis; S2 cited only for what
     the public page shows.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0164.a
   block: B0164
   section: d3-key-information-assets
@@ -12212,22 +12294,22 @@
   block: B0182
   section: d4-continuum-lens
   kind: analysis
-  status: analysis
-  quote: outpatient and children's services carry the longest waits because they depend on licensed clinicians in
-    shortage areas
+  status: corrected
+  quote: Outpatient and children's services depend on licensed clinicians, who are in short supply across much of
+    the state
   anchor_ok: true
   original_claim: Outpatient and children's services carry the longest waits because they depend on licensed clinicians
     in shortage areas.
   sources: []
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0182.d
   block: B0182
   section: d4-continuum-lens
   kind: description
   status: newly-sourced
-  quote: the forensic hospital, which needs nurses and mental health technicians in Tuscaloosa
+  quote: The forensic hospital needs nurses and mental health technicians in Tuscaloosa
   anchor_ok: true
   original_claim: Alabama's forensic hospital (Taylor Hardin Secure Medical Facility) is in Tuscaloosa and requires
     psychiatric nursing and security staff.
@@ -12242,19 +12324,19 @@
   looked: ''
   note: '''psychiatric nursing and security staff'' changed to the two staff groups ADMH''s staffing slides count;
     no source read mentions security staff.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0182.e
   block: B0182
   section: d4-continuum-lens
   kind: analysis
-  status: analysis
-  quote: is the system's weakest link
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: The forensic hospital is the weakest link in Alabama's mental health system with respect to workforce.
   sources: []
   looked: ''
-  note: ''
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: The cited source measures shortage, not waiting times.'
+  checked: '2026-12-30'
 - id: B0182.f
   block: B0182
   section: d4-continuum-lens
@@ -12268,6 +12350,18 @@
   looked: ''
   note: ''
   checked: '2026-10-03'
+- id: B0182.n1
+  block: B0182
+  section: d4-continuum-lens
+  kind: absence
+  status: absence
+  quote: no statewide figures on waiting times were found
+  anchor_ok: true
+  original_claim: ''
+  sources: []
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0184.a
   block: B0184
   section: d4-key-actors
@@ -12645,13 +12739,13 @@
   section: d4-gaps-and-opportunities
   kind: analysis
   status: analysis
-  quote: 'ADMH plan goals touched: C1, C2, C3, C4, A5'
+  quote: 'Related priorities in the ADMH Strategic Plan: System of Care Transformation; Workforce Health and Wellness'
   anchor_ok: true
   original_claim: This report maps the workforce domain to ADMH strategic plan goals C1, C2, C3, C4 and A5.
   sources: []
   looked: ''
   note: Goal numbering is Little Orange Fish's own (S94), per ruling 40; key added.
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0193.a
   block: B0193
   section: d4-key-information-assets
@@ -12996,15 +13090,16 @@
   block: B0201
   section: d5-facilities
   kind: analysis
-  status: analysis
-  quote: meaning the physical capacity exists to absorb growth before new construction
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: Because crisis-center utilization averaged 27 percent, the physical capacity exists to absorb
     growth before any new construction is needed.
   sources: []
   looked: ''
-  note: The report's inference from the 27 percent figure; ADMH's printed response disputes the figure (see B0201.n1).
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: The 27 percent figure is disputed by the Department, so it cannot
+    by itself show that new construction is unnecessary.'
+  checked: '2026-12-30'
 - id: B0201.n1
   block: B0201
   section: d5-facilities
@@ -13070,6 +13165,18 @@
     sentence, built from the agency response printed in the evaluation (S29) and Alabama Daily News''s report of
     the Department''s public pushback (S87b); evidence quotes are those recorded in pass A and by the Domain 5 editor.'
   checked: '2026-10-03'
+- id: B0201.n3
+  block: B0201
+  section: d5-facilities
+  kind: absence
+  status: absence
+  quote: The two statements have not been reconciled in any published source found
+  anchor_ok: true
+  original_claim: ''
+  sources: []
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0202.a
   block: B0202
   section: d5-facilities
@@ -13361,7 +13468,7 @@
   section: d5-facilities
   kind: status
   status: verified
-  quote: is due to be completed by 15 October 2026
+  quote: was due to be completed by 15 October 2026
   anchor_ok: true
   original_claim: The Governor Kay Ivey Correctional Complex was due to be completed in October 2026.
   sources:
@@ -13370,7 +13477,7 @@
     locator: body
   looked: ''
   note: 'Tense and date made exact: the contractual completion date is 15 October 2026, twelve days after this review.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0204.e
   block: B0204
   section: d5-facilities
@@ -13392,9 +13499,9 @@
   block: B0204
   section: d5-facilities
   kind: description
-  status: absence
-  quote: No report of completion, opening or a revised date was found as of 3 October 2026.
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: ''
   sources: []
   looked: '3 Oct 2026: four web searches on the complex, the contractor (Caddell) and the 15 October deadline; latest
@@ -13402,9 +13509,23 @@
     and a ConstructConnect piece of 3 August 2026 repeating that the project ''may miss its Oct. 15 completion deadline''.
     The Department of Corrections'' news page showed no release on the complex and nothing later than 19 August
     2026. The Reflector''s own site search returned a 403.'
-  note: Editor's status check requested for today. The deadline has not yet passed, so neither completion nor a
-    slip is established.
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: A new date was reported.'
+  checked: '2026-12-30'
+- id: B0204.n2
+  block: B0204
+  section: d5-facilities
+  kind: status
+  status: updated
+  quote: had given April 2028 as the opening date
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 336
+    quote: would open in April 2028
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0206.a
   block: B0206
   section: d5-information-systems
@@ -14425,8 +14546,8 @@
   block: B0222
   section: d5-gaps-and-opportunities
   kind: figure
-  status: newly-sourced
-  quote: Crisis-center utilization of 27 percent, as ACES measured it for FY2024
+  status: corrected
+  quote: ACES measured average utilization at 27 percent in FY2024
   anchor_ok: true
   original_claim: Utilization of Alabama's crisis centers was 27 percent.
   sources:
@@ -14436,20 +14557,33 @@
     locator: p. 12 (also summary p. vii)
   looked: ''
   note: Carries the body claim's source (B0201.d). ADMH disputes the figure in the same document.
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0222.b
   block: B0222
   section: d5-gaps-and-opportunities
   kind: analysis
-  status: analysis
-  quote: means the first growth can come from referrals and transport, not construction
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: 'Recommendation: use the capacity already built; low crisis-center utilization means the first
     growth in crisis services can come from referrals and transport rather than construction.'
   sources: []
   looked: ''
+  note: 'Removed in the December 2026 update: The earlier text drew a conclusion from one side of a disputed figure.'
+  checked: '2026-12-30'
+- id: B0222.n1
+  block: B0222
+  section: d5-gaps-and-opportunities
+  kind: analysis
+  status: analysis
+  quote: An agreed method and a published monthly count for each center would show whether the need is for more
+    beds, more staff, or better referral and transport.
+  anchor_ok: true
+  original_claim: ''
+  sources: []
+  looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0223.a
   block: B0223
   section: d5-gaps-and-opportunities
@@ -14624,7 +14758,7 @@
   section: d5-gaps-and-opportunities
   kind: analysis
   status: analysis
-  quote: 'ADMH plan goals touched: A1, A2, A6, D4'
+  quote: 'Related priorities in the ADMH Strategic Plan: System of Care Transformation; Resources'
   anchor_ok: true
   original_claim: This report maps the medicines, technology and infrastructure domain to ADMH strategic plan goals
     A1, A2, A6 and D4.
@@ -14632,7 +14766,7 @@
   looked: ''
   note: 'Ruling 40: goal numbering comes from Little Orange Fish''s alignment analysis of the full plan (S94), which
     is not public; attribution added in the line.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0229.a
   block: B0229
   section: d5-key-information-assets
@@ -16281,7 +16415,8 @@
   section: d6-gaps-and-opportunities
   kind: analysis
   status: analysis
-  quote: 'ADMH plan goals touched: A6, D2, D3, E2'
+  quote: 'Related priorities in the ADMH Strategic Plan: System of Care Transformation; Resources; Awareness and
+    Knowledge'
   anchor_ok: true
   original_claim: The report maps Domain 6 (Information, Data and Quality Improvement) to goals A6, D2, D3 and E2
     of the ADMH Strategic Plan.
@@ -16291,7 +16426,7 @@
     locator: 'public strategy page: five priorities and three principles, no goal numbering (pass A card)'
   looked: ''
   note: 'Ruling 40: goal numbering attributed to the author''s own analysis; open item to register the full plan.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0264.a
   block: B0264
   section: d6-key-information-assets
@@ -17125,7 +17260,7 @@
   section: d7-what-the-data-show
   kind: figure
   status: verified
-  quote: Alabama ranks 50th of 51 on Mental Health America's youth measures
+  quote: Alabama ranked 50th of 51 on Mental Health America's youth measures in the 2025 edition
   anchor_ok: true
   original_claim: Alabama ranks 50th of 51 on Mental Health America's youth measures (State of Mental Health in
     America 2025).
@@ -17135,7 +17270,7 @@
     locator: pp. 9-13 ranking tables; web 'Youth Ranking' page
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0276.b
   block: B0276
   section: d7-what-the-data-show
@@ -18052,14 +18187,15 @@
   section: d7-gaps-and-opportunities
   kind: analysis
   status: analysis
-  quote: 'ADMH plan goals touched: A5, B2, B3, E3'
+  quote: 'Related priorities in the ADMH Strategic Plan: System of Care Transformation; Child and Family Services;
+    Awareness and Knowledge'
   anchor_ok: true
   original_claim: The report maps Domain 7 (Equity, Inclusion and Cultural Responsiveness) to goals A5, B2, B3 and
     E3 of the ADMH Strategic Plan.
   sources: []
   looked: ''
   note: 'Ruling 40: the goal numbering is from the internal alignment analysis, not the public strategy page.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0298.a
   block: B0298
   section: d7-key-information-assets
@@ -18846,15 +18982,14 @@
   section: d8-what-advocacy-has-achieved-and-where-it
   kind: analysis
   status: analysis
-  quote: Advocacy that worked by showing need now has to work by showing results — which makes Domain 6 the advocacy
-    domain.
+  quote: Later budget decisions have depended more on evidence of results, which Domain 6 covers.
   anchor_ok: true
   original_claim: The report judges that advocacy which worked by showing need must now work by showing results,
     which makes Domain 6 (data and quality) the advocacy domain.
   sources: []
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0311.a
   block: B0311
   section: d8-continuum-lens
@@ -19262,21 +19397,20 @@
   section: d8-gaps-and-opportunities
   kind: self
   status: self
-  quote: Little Orange Fish plans a North Alabama edition of this report, built on the same domains, as a planning
-    instrument for the region.
+  quote: covers Madison and Cullman counties using the same domains
   anchor_ok: true
   original_claim: Little Orange Fish plans a North Alabama edition of this report, built on the same domains, as
     a planning instrument for the region.
   sources: []
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0321.a
   block: B0321
   section: d8-gaps-and-opportunities
   kind: analysis
   status: analysis
-  quote: 'ADMH plan goals touched: E1, E2, E3, D1'
+  quote: 'Related priorities in the ADMH Strategic Plan: Resources; Awareness and Knowledge'
   anchor_ok: true
   original_claim: The report maps Domain 8 (Community Engagement, Education and Advocacy) to goals E1, E2, E3 and
     D1 of the ADMH Strategic Plan.
@@ -19287,7 +19421,7 @@
   looked: ''
   note: 'Ruling 40: the goal numbering is from Little Orange Fish''s own alignment analysis of the full plan, which
     is not public.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0323.a
   block: B0323
   section: d8-key-information-assets
@@ -19548,8 +19682,8 @@
   block: B0331
   section: s9-where-alabama-stands
   kind: figure
-  status: verified
-  quote: Alabama ranks 50th of 51 on Mental Health America's composite youth measures
+  status: updated
+  quote: Alabama ranked 50th of 51 on Mental Health America's composite youth measures
   anchor_ok: true
   original_claim: Alabama ranks 50th of 51 (states plus D.C.) on Mental Health America's composite youth ranking
     in The State of Mental Health in America 2025.
@@ -19559,7 +19693,7 @@
     locator: pp. 9-13 ranking tables
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0331.b
   block: B0331
   section: s9-where-alabama-stands
@@ -19825,6 +19959,21 @@
   note: Was cited to S94 only. S113 is dated November 2023; the added clause 'no later state survey was found as
     of October 2026' is this edit's own finding.
   checked: '2026-10-03'
+- id: B0331.n1
+  block: B0331
+  section: s9-where-alabama-stands
+  kind: figure
+  status: updated
+  quote: received no treatment was 60.7 percent
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 337
+    quote: ''
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0333.a
   block: B0333
   section: s9-the-department-s-children-s-system
@@ -20003,8 +20152,8 @@
   block: B0333
   section: s9-the-department-s-children-s-system
   kind: figure
-  status: reattributed
-  quote: (ages 12–18) in Huntsville
+  status: updated
+  quote: (ages 12–18 at opening
   anchor_ok: true
   original_claim: WellStone's pediatric crisis unit in Huntsville serves ages 12–18.
   sources:
@@ -20013,7 +20162,7 @@
     locator: pp. 22-23
   looked: ''
   note: Neither S1 nor S107 gives the ages; the FY2024 annual report does.
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0333.l
   block: B0333
   section: s9-the-department-s-children-s-system
@@ -20114,6 +20263,21 @@
   looked: ''
   note: 'Ruling 19: the line was not added in FY2027.'
   checked: '2026-10-03'
+- id: B0333.n1
+  block: B0333
+  section: s9-the-department-s-children-s-system
+  kind: status
+  status: newly-sourced
+  quote: patients as young as eight by February 2026
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 330
+    quote: to serve patients as young as eight years old
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0334.a
   block: B0334
   section: s9-the-department-s-children-s-system
@@ -21121,14 +21285,15 @@
   block: B0344
   section: s9-juvenile-justice
   kind: self
-  status: self
-  quote: (goal B5 in this report's numbering)
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: This report numbers the ADMH strategic-plan goal on juvenile-justice collaboration as goal B5.
   sources: []
   looked: ''
-  note: ''
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: The A1–E3 codes came from an unpublished analysis. The Department
+    publishes five named priorities, so readers can now check the match.'
+  checked: '2026-12-30'
 - id: B0346.a
   block: B0346
   section: s9-early-childhood-and-maternal-mental
@@ -21660,14 +21825,14 @@
   section: s9-reading-alabama-against-selected-system
   kind: description
   status: self
-  quote: ADMH goal B4 names it
+  quote: Included in the ADMH plan, according to Little Orange Fish's reading of the full plan
   anchor_ok: true
   original_claim: 'System of Care principle ''Cross-agency coordination'': ADMH strategic-plan goal B4 (in this
     report''s numbering) names cross-agency coordination.'
   sources: []
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0354.i
   block: B0354
   section: s9-reading-alabama-against-selected-system
@@ -22017,14 +22182,14 @@
   section: s9-gaps-and-opportunities
   kind: description
   status: self
-  quote: the state plan's goal B4 (shared objectives with child-serving agencies)
+  quote: the state plan includes shared objectives with child-serving agencies
   anchor_ok: true
   original_claim: ADMH's strategic plan includes a goal (B4 in this report's numbering) of shared objectives with
     child-serving agencies.
   sources: []
   looked: ''
   note: 'Ruling 40: attributed to the alignment analysis.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0358.c
   block: B0358
   section: s9-gaps-and-opportunities
@@ -22111,8 +22276,8 @@
   block: B0360
   section: s9-gaps-and-opportunities
   kind: figure
-  status: newly-sourced
-  quote: The state has one pediatric crisis unit, with 24 beds for ages 12–18
+  status: updated
+  quote: The state has one pediatric crisis unit, with 24 beds
   anchor_ok: true
   original_claim: One 24-bed facility-based crisis unit for ages 12–18 (WellStone, Huntsville) serves the whole
     state of Alabama.
@@ -22130,7 +22295,7 @@
   looked: ''
   note: '''Serves the state'' was not in any source (no catchment is given for the pediatric unit); the sentence
     now says the state has one.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0360.b
   block: B0360
   section: s9-gaps-and-opportunities
@@ -22143,6 +22308,21 @@
   looked: ''
   note: ''
   checked: '2026-10-03'
+- id: B0360.n1
+  block: B0360
+  section: s9-gaps-and-opportunities
+  kind: status
+  status: newly-sourced
+  quote: was taking patients as young as eight by February 2026
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 330
+    quote: to serve patients as young as eight years old
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0361.a
   block: B0361
   section: s9-gaps-and-opportunities
@@ -22217,8 +22397,8 @@
   block: B0363
   section: s9-gaps-and-opportunities
   kind: self
-  status: self
-  quote: 'ADMH plan goals touched: B1, B2, B3, B4, B5, A2, A5'
+  status: analysis
+  quote: 'Related priorities in the ADMH Strategic Plan: System of Care Transformation; Child and Family Services'
   anchor_ok: true
   original_claim: Section 9 of this report touches ADMH strategic-plan goals B1, B2, B3, B4, B5, A2 and A5 (in the
     report's numbering).
@@ -22229,7 +22409,7 @@
     locator: strategy page, list of five priorities; no goal numbering
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0368.a
   block: B0368
   section: s10-scope-and-frame
@@ -24366,34 +24546,28 @@
   block: B0384
   section: s10-intercept-4-reentry
   kind: status
-  status: verified
-  quote: is set for trial in November 2026
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: As of the report date (October 2026), the U.S. Department of Justice's suit over Alabama prison
     conditions is set for trial in November 2026.
-  sources:
-  - n: 72
-    quote: filed a heavily redacted motion for summary judgment ahead of a scheduled November trial
-    locator: para 1 (article of 3 September 2026)
+  sources: []
   looked: 'Pass A: one search on 3 October 2026 found no later report of a ruling on the motion or a change of trial
     date. Not repeated here.'
-  note: Status as of 3 September 2026.
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: The case settled.'
+  checked: '2026-12-30'
 - id: B0384.o
   block: B0384
   section: s10-intercept-4-reentry
   kind: event
-  status: verified
-  quote: after a government motion for summary judgment in September
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: The federal government moved for summary judgment in its suit against ADOC in September 2026.
-  sources:
-  - n: 72
-    quote: Federal prosecutors Wednesday filed a heavily redacted motion for summary judgment
-    locator: para 1; 'Wednesday' is 2 September 2026
+  sources: []
   looked: ''
-  note: ''
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: The case settled.'
+  checked: '2026-12-30'
 - id: B0384.p
   block: B0384
   section: s10-intercept-4-reentry
@@ -24531,16 +24705,16 @@
   block: B0384
   section: s10-intercept-4-reentry
   kind: description
-  status: absence
-  quote: no report of completion or of a new date was found as of 3 October 2026
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: ''
   sources: []
   looked: 'As recorded by the Domain 5 editor on 3 October 2026 (B0204.n1): four web searches on the complex, the
     contractor and the 15 October deadline found nothing later than the 28 July 2026 reports; pass A''s one search
     agreed; confirmed by the editor-in-chief''s status note. Not repeated here.'
-  note: The deadline had not yet passed on the review date.
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: A new date was reported.'
+  checked: '2026-12-30'
 - id: B0384.w
   block: B0384
   section: s10-intercept-4-reentry
@@ -24574,6 +24748,55 @@
   note: Ruling 14. Alabama Appleseed's count from an ADOC records request; the page as read is dated 2 February
     2026 (the ruling says 3 February).
   checked: '2026-10-03'
+- id: B0384.n4
+  block: B0384
+  section: s10-intercept-4-reentry
+  kind: event
+  status: updated
+  quote: was settled on 30 November 2026, shortly before trial
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 334
+    quote: announced a settlement of a long-running lawsuit
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0384.n5
+  block: B0384
+  section: s10-intercept-4-reentry
+  kind: event
+  status: updated
+  quote: it takes effect on 1 January 2027 and calls for joint progress reports every four months, with no outside
+    monitor
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 335
+    quote: The deal takes effect on January 1, 2027.
+    locator: ''
+  - n: 335
+    quote: to submit joint progress reports every four months
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0384.n6
+  block: B0384
+  section: s10-intercept-4-reentry
+  kind: status
+  status: updated
+  quote: had given April 2028 as the opening date
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 336
+    quote: would open in April 2028
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0385.a
   block: B0385
   section: s10-intercept-4-reentry
@@ -25469,8 +25692,8 @@
   block: B0389
   section: s10-alabama-against-the-intercepts
   kind: status
-  status: verified
-  quote: DOJ trial Nov 2026
+  status: updated
+  quote: DOJ suit settled Nov 2026
   anchor_ok: true
   original_claim: The U.S. Department of Justice's trial against Alabama over prison conditions is set for November
     2026 (summary-table restatement of B0384).
@@ -25480,7 +25703,7 @@
     locator: para 1 (article of 3 September 2026)
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0389.v
   block: B0389
   section: s10-alabama-against-the-intercepts
@@ -26011,13 +26234,13 @@
   section: s10-gaps-and-opportunities
   kind: analysis
   status: analysis
-  quote: 'ADMH plan goals touched: A1, A2, A5, B5'
+  quote: 'Related priorities in the ADMH Strategic Plan: System of Care Transformation; Child and Family Services'
   anchor_ok: true
   original_claim: The justice-interface domain touches ADMH strategic plan goals A1, A2, A5 and B5 (report's mapping).
   sources: []
   looked: ''
   note: 'Ruling 40: goal numbering is Little Orange Fish''s own; cited to S94 as in Domains 1 and 4.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0403.a
   block: B0403
   section: s11-scope-and-frame
@@ -28630,14 +28853,15 @@
   section: s11-gaps-and-opportunities
   kind: analysis
   status: analysis
-  quote: 'ADMH plan goals touched: A5, D4, E3'
+  quote: 'Related priorities in the ADMH Strategic Plan: System of Care Transformation; Resources; Awareness and
+    Knowledge'
   anchor_ok: true
   original_claim: The report maps Section 11 (housing, social determinants and community supports) to ADMH strategic
     plan goals A5, D4 and E3.
   sources: []
   looked: ''
   note: 'Ruling 40: goal numbering attributed to the author''s own analysis; open item to register the full plan.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0436.a
   block: B0436
   section: s12-scope
@@ -30973,14 +31197,14 @@
   section: s12-gaps-and-opportunities
   kind: analysis
   status: analysis
-  quote: 'ADMH plan goals touched: A3, D1, D2, D3, D4'
+  quote: 'Related priorities in the ADMH Strategic Plan: System of Care Transformation; Resources'
   anchor_ok: true
   original_claim: The report maps Section 12 (payers, coverage and the CCBHC transition) to ADMH strategic plan
     goals A3, D1, D2, D3 and D4.
   sources: []
   looked: ''
   note: 'Ruling 40: goal numbering attributed to the alignment analysis; open item.'
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0470.a
   block: B0470
   section: cross-domain-dependency-map
@@ -31540,15 +31764,15 @@
   block: B0471
   section: cross-domain-dependency-map
   kind: analysis
-  status: analysis
-  quote: Infrastructure (5) → Services (3)|Built capacity precedes use
+  status: corrected
+  quote: Infrastructure (5) → Services (3)|Facilities and beds limit what can be offered
   anchor_ok: true
   original_claim: 'Dependency link: Infrastructure (domain 5) conditions Services (domain 3) because built capacity
     precedes use.'
   sources: []
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0471.x
   block: B0471
   section: cross-domain-dependency-map
@@ -31569,15 +31793,14 @@
   block: B0471
   section: cross-domain-dependency-map
   kind: analysis
-  status: analysis
-  quote: which this report reads as capacity to absorb growth before new construction
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: Because crisis centers are under-utilized, service growth can come before any new construction.
   sources: []
   looked: ''
-  note: The report's inference; ACES does not say it, and the Department disputes the figure (next clause). Marked
-    as the report's reading, as in Domain 5 (B0201.e).
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: Conclusion rested on a disputed figure.'
+  checked: '2026-12-30'
 - id: B0471.n5
   block: B0471
   section: cross-domain-dependency-map
@@ -31741,15 +31964,15 @@
   block: B0471
   section: cross-domain-dependency-map
   kind: analysis
-  status: analysis
-  quote: Equity (7) → Financing (2)|Coverage decides who the state pays for
+  status: corrected
+  quote: Financing (2) → Equity (7)|Coverage affects who gets care
   anchor_ok: true
   original_claim: 'Dependency link: Equity (domain 7) conditions Financing (domain 2) because coverage decides who
     the state pays for.'
   sources: []
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0471.ai
   block: B0471
   section: cross-domain-dependency-map
@@ -32958,7 +33181,7 @@
   section: appendix-a
   kind: self
   status: self
-  quote: '"Plan goals touched" lines'
+  quote: '"Related priorities" line in each section, using the five priorities on ADMH''s public strategy page'
   anchor_ok: true
   original_claim: The report's "Plan goals touched" lines refer to the goals of the ADMH Strategic Plan 2025–2028.
   sources:
@@ -32967,25 +33190,21 @@
     locator: strategy page
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0476.n
   block: B0476
   section: appendix-a
   kind: self
-  status: self
-  quote: the A1–E3 goal numbering is Little Orange Fish's own, from its alignment analysis of the full plan; ADMH's
-    public strategy page shows only the five priorities
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: The A1–E3 goal numbering used in the report follows Little Orange Fish's own alignment analysis
     of the full ADMH Strategic Plan 2025–2028 (it is not ADMH's numbering).
-  sources:
-  - n: 40
-    quote: System of Care Transformation; Child & Family Services; Workforce Health & Wellness; Resources; Awareness
-      & Knowledge
-    locator: strategy page, list of five priorities
+  sources: []
   looked: ''
-  note: 'Ruling 40: the numbering is not ADMH''s and the full plan is not public (open item).'
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: The A1–E3 codes came from an unpublished analysis. The Department
+    publishes five named priorities, so readers can now check the match.'
+  checked: '2026-12-30'
 - id: B0478.a
   block: B0478
   section: appendix-b
@@ -36622,9 +36841,9 @@
   block: B0626
   section: appendix-d-waiting-on-a-date
   kind: absence
-  status: absence
-  quote: Whether the Elmore County prison complex was completed by its deadline of 15 October 2026
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: It could not be confirmed whether the Elmore County correctional complex opened in October 2026.
   sources: []
   looked: 'Four web searches on the complex, Caddell and the 15 October deadline; ConstructConnect article of 3
@@ -36642,10 +36861,8 @@
     has ''sights set on a women-only facility in Thomasville next'', and a Bureau bid notice for site work at a
     ''Thomasville Life Tech Campus'' due 1 September 2026; neither could be opened (both hosts blocked by the fetch
     tool).'
-  note: 'Still open, and now dated: the deadline is 15 October 2026, after the review date. Appendix D open item
-    OI-90 (Waiting on a date). Body blocks concerned: B0204, B0384, B0385. To close: Re-check after 15 October 2026
-    for a completion or delay notice, and read the Bureau''s locations page and the 28 September report.'
-  checked: '2026-10-03'
+  note: 'Removed in the December 2026 update: A new date was reported.'
+  checked: '2026-12-30'
 - id: B0626.b
   block: B0626
   section: appendix-d-waiting-on-a-date
@@ -36707,6 +36924,21 @@
   looked: ''
   note: Restates the body (B0385.b); sources carried from the body ledger.
   checked: '2026-10-03'
+- id: B0626.n3
+  block: B0626
+  section: appendix-d-waiting-on-a-date
+  kind: status
+  status: updated
+  quote: April 2028 has been reported but not confirmed by the Department
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 336
+    quote: would open in April 2028
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0627.a
   block: B0627
   section: null
@@ -37049,3 +37281,190 @@
   looked: ''
   note: New row for this text (v261003.1), added on the editor-in-chief's instruction.
   checked: '2026-10-03'
+- id: B0636.n1
+  block: B0636
+  section: guide-changes-since-october-2026
+  kind: event
+  status: newly-sourced
+  quote: announced in December a plan to bring the Alabama Medicaid Agency and the departments of Mental Health,
+    Public Health and Human Resources into one Department of Health and Human Services led by Dr. Darrel Weaver
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 331
+    quote: will all fall under the umbrella of the new HHS department
+    locator: ''
+  - n: 331
+    quote: Dr. Darrel Weaver will lead the consolidated agency.
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0636.n2
+  block: B0636
+  section: guide-changes-since-october-2026
+  kind: status
+  status: newly-sourced
+  quote: The announcement did not say whether the Legislature must approve the plan
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 332
+    quote: whether the Legislature must approve it
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0636.n3
+  block: B0636
+  section: guide-changes-since-october-2026
+  kind: absence
+  status: absence
+  quote: No statement on who will lead mental health services within the new department was found.
+  anchor_ok: true
+  original_claim: ''
+  sources: []
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0637.n1
+  block: B0637
+  section: guide-changes-since-october-2026
+  kind: event
+  status: newly-sourced
+  quote: was reappointed chairman of the House Ways and Means General Fund Committee in November 2026
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 333
+    quote: has been reappointed chairman of the House Ways and Means General Fund Committee
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0638.n1
+  block: B0638
+  section: guide-changes-since-october-2026
+  kind: event
+  status: newly-sourced
+  quote: was settled on 30 November 2026 instead of going to trial
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 334
+    quote: announced a settlement of a long-running lawsuit
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0638.n2
+  block: B0638
+  section: guide-changes-since-october-2026
+  kind: event
+  status: newly-sourced
+  quote: The court approved the agreement on 4 December; it takes effect on 1 January 2027
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 335
+    quote: approved the consent decree on December 4
+    locator: ''
+  - n: 335
+    quote: The deal takes effect on January 1, 2027.
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0638.n3
+  block: B0638
+  section: guide-changes-since-october-2026
+  kind: status
+  status: newly-sourced
+  quote: does not require an outside monitor
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 335
+    quote: does not require an outside monitor to verify compliance
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0639.n1
+  block: B0639
+  section: guide-changes-since-october-2026
+  kind: status
+  status: newly-sourced
+  quote: given April 2028 as the opening date
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 336
+    quote: would open in April 2028
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0640.n1
+  block: B0640
+  section: guide-changes-since-october-2026
+  kind: figure
+  status: newly-sourced
+  quote: ranks Alabama 50th of 51 overall, 38th on adult measures and 50th on youth measures
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 337
+    quote: ''
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0640.n2
+  block: B0640
+  section: guide-changes-since-october-2026
+  kind: figure
+  status: newly-sourced
+  quote: one mental health provider for every 640 residents, against 740 in the 2025 edition
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 337
+    quote: ''
+    locator: ''
+  - n: 35
+    quote: ''
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0640.n3
+  block: B0640
+  section: guide-changes-since-october-2026
+  kind: figure
+  status: newly-sourced
+  quote: 60.7 percent, against 66.4 percent
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 337
+    quote: ''
+    locator: ''
+  - n: 35
+    quote: ''
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0641.n1
+  block: B0641
+  section: guide-changes-since-october-2026
+  kind: absence
+  status: absence
+  quote: no extension was found as of 30 December 2026
+  anchor_ok: true
+  original_claim: ''
+  sources: []
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
