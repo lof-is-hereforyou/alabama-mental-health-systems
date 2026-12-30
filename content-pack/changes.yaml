@@ -15008,3 +15008,60 @@
   amends_revision: true
   needs_author: true
   decision: pending
+- id: CH-796
+  block: B0105
+  section: d2-payers-other-than-the-state
+  type: update
+  weight: substantive
+  old: a substance-use 1115 waiver has been pending at CMS since July 2023 [98]
+  new: a substance-use 1115 waiver, requested in July 2023 [98], was approved on 22 December 2026 and takes effect
+    on 1 January 2027 [338]
+  reason: The demonstration was approved on 22 December 2026.
+  sources:
+  - 338
+  claims:
+  - B0105.m
+  - B0105.n2
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-797
+  block: B0445
+  section: s12-medicaid-behavioral-health
+  type: update
+  weight: substantive
+  old: remains pending at CMS [98].
+  new: '[98], was approved on 22 December 2026. It runs from 1 January 2027 through 31 December 2031 and includes
+    a pilot for uninsured adults in nine counties [338].'
+  reason: The demonstration was approved on 22 December 2026.
+  sources:
+  - 338
+  claims:
+  - B0445.b
+  - B0445.n1
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending
+- id: CH-798
+  block: B0463
+  section: s12-gaps-and-opportunities
+  type: update
+  weight: substantive
+  old: '**Watch the SUD waiver.** Three years pending at CMS [98], it is the mechanism for Medicaid-funded residential
+    substance-use treatment [290].'
+  new: '**Follow how the substance use waiver is put in place.** It was approved in December 2026 after more than
+    three years [98] [338] and is the mechanism for Medicaid-funded residential substance-use treatment [290]. Federal
+    money for that care depends on approval of the state''s implementation plan [338].'
+  reason: The demonstration was approved on 22 December 2026.
+  sources:
+  - 338
+  claims:
+  - B0463.a
+  - B0463.b
+  - B0463.n1
+  pass: section-editor
+  amends_revision: true
+  needs_author: true
+  decision: pending

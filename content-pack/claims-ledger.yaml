@@ -6792,8 +6792,8 @@
   block: B0105
   section: d2-payers-other-than-the-state
   kind: status
-  status: verified
-  quote: a substance-use 1115 waiver has been pending at CMS since July 2023
+  status: updated
+  quote: a substance-use 1115 waiver, requested in July 2023
   anchor_ok: true
   original_claim: Alabama's Section 1115 substance-use-disorder waiver application has been pending at CMS since
     July 2023 and was still pending as of the report date (October 2026).
@@ -6803,7 +6803,7 @@
     locator: Status field; 'Pending Application' dated 07/14/2023
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0105.n1
   block: B0105
   section: d2-payers-other-than-the-state
@@ -6823,6 +6823,21 @@
   note: 'Consistency pass: KFF''s July 2026 figures added so that the section agrees with Section 12 (B0439); evidence
     carried from the Section 12 editor''s reading of KFF''s coverage-gap brief (read in the browser, 3 October 2026).'
   checked: '2026-10-03'
+- id: B0105.n2
+  block: B0105
+  section: d2-payers-other-than-the-state
+  kind: event
+  status: updated
+  quote: was approved on 22 December 2026 and takes effect on 1 January 2027
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 338
+    quote: ''
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0106.a
   block: B0106
   section: d2-payers-other-than-the-state
@@ -29812,18 +29827,31 @@
   block: B0445
   section: s12-medicaid-behavioral-health
   kind: status
-  status: verified
-  quote: remains pending at CMS
-  anchor_ok: true
+  status: removed
+  quote: ''
+  anchor_ok: false
   original_claim: Alabama's Section 1115 substance-use disorder waiver application remains pending at CMS as of
     the report date (October 2026).
+  sources: []
+  looked: ''
+  note: 'Removed in the December 2026 update: The demonstration was approved on 22 December 2026.'
+  checked: '2026-12-30'
+- id: B0445.n1
+  block: B0445
+  section: s12-medicaid-behavioral-health
+  kind: status
+  status: updated
+  quote: It runs from 1 January 2027 through 31 December 2031 and includes a pilot for uninsured adults in nine
+    counties
+  anchor_ok: true
+  original_claim: ''
   sources:
-  - n: 98
-    quote: Pending
-    locator: Status field
+  - n: 338
+    quote: ''
+    locator: ''
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0446.a
   block: B0446
   section: s12-medicaid-behavioral-health
@@ -31129,8 +31157,8 @@
   block: B0463
   section: s12-gaps-and-opportunities
   kind: figure
-  status: newly-sourced
-  quote: Three years pending at CMS
+  status: updated
+  quote: It was approved in December 2026 after more than three years
   anchor_ok: true
   original_claim: Alabama's substance-use disorder 1115 waiver has been pending at CMS for three years (submitted
     July 2023; restates B0445).
@@ -31140,13 +31168,13 @@
     locator: Status field; 'Pending Application' dated 07/14/2023 (re-read 3 October 2026)
   looked: ''
   note: 14 July 2023 to 3 October 2026 is a little over three years.
-  checked: '2026-10-03'
+  checked: '2026-12-30'
 - id: B0463.b
   block: B0463
   section: s12-gaps-and-opportunities
   kind: description
   status: newly-sourced
-  quote: it is the mechanism for Medicaid-funded residential substance-use treatment
+  quote: is the mechanism for Medicaid-funded residential substance-use treatment
   anchor_ok: true
   original_claim: The pending SUD 1115 waiver is the mechanism by which Alabama Medicaid would fund residential
     substance-use treatment.
@@ -31160,7 +31188,22 @@
     locator: application, p. 3
   looked: ''
   note: ''
-  checked: '2026-10-03'
+  checked: '2026-12-30'
+- id: B0463.n1
+  block: B0463
+  section: s12-gaps-and-opportunities
+  kind: status
+  status: updated
+  quote: Federal money for that care depends on approval of the state's implementation plan
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 338
+    quote: may not claim FFP for services provided in IMDs
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
 - id: B0464.a
   block: B0464
   section: s12-gaps-and-opportunities
@@ -37462,6 +37505,65 @@
   kind: absence
   status: absence
   quote: no extension was found as of 30 December 2026
+  anchor_ok: true
+  original_claim: ''
+  sources: []
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0642.n1
+  block: B0642
+  section: guide-changes-since-october-2026
+  kind: event
+  status: newly-sourced
+  quote: approved Alabama's request, submitted in July 2023, for a Medicaid substance use demonstration running
+    from 1 January 2027 through 31 December 2031
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 338
+    quote: ''
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0642.n2
+  block: B0642
+  section: guide-changes-since-october-2026
+  kind: status
+  status: newly-sourced
+  quote: uninsured adults aged 21 to 64 with a substance use disorder in nine counties, including Madison and Cullman,
+    with income up to about 20 percent of the federal poverty level
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 338
+    quote: effectively 20 percent FPL with the disregard equal to 5 percent FPL
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0642.n3
+  block: B0642
+  section: guide-changes-since-october-2026
+  kind: status
+  status: newly-sourced
+  quote: may not claim federal money for care in those facilities until its implementation plan is approved
+  anchor_ok: true
+  original_claim: ''
+  sources:
+  - n: 338
+    quote: may not claim FFP for services provided in IMDs
+    locator: ''
+  looked: ''
+  note: ''
+  checked: '2026-12-30'
+- id: B0642.n4
+  block: B0642
+  section: guide-changes-since-october-2026
+  kind: absence
+  status: absence
+  quote: No enrollment instructions were found as of 30 December 2026.
   anchor_ok: true
   original_claim: ''
   sources: []

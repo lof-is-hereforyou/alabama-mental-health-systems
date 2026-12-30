@@ -3,9 +3,9 @@ import { expect, test } from '@playwright/test';
 
 test('/changes defaults to substantive, filters by section, downloads CSV', async ({ page }) => {
   await page.goto('/changes');
-  await expect(page.getByTestId('changes-counts')).toContainText('795');
+  await expect(page.getByTestId('changes-counts')).toContainText('798');
   await expect(page.getByTestId('filter-weight')).toHaveValue('substantive');
-  await expect(page.getByTestId('changes-shown')).toHaveText('229 shown');
+  await expect(page.getByTestId('changes-shown')).toHaveText('232 shown');
   const cards = page.getByTestId('change-card');
   await expect(cards.first()).toContainText('substantive');
   await page.getByTestId('filter-section').selectOption('d3');

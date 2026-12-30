@@ -98,6 +98,8 @@ The report was checked against its sources on 3 October 2026. This section lists
 
 - **State budget.** Rep. Rex Reynolds of Huntsville was reappointed chairman of the House Ways and Means General Fund Committee in November 2026; the committee oversees funding for Medicaid and mental health services [333]. <!-- b: B0637 -->
 
+- **Medicaid coverage of substance use treatment.** On 22 December 2026 the federal government approved Alabama's request, submitted in July 2023, for a Medicaid substance use demonstration running from 1 January 2027 through 31 December 2031 [338]. It allows federal Medicaid money for short-term residential and inpatient substance use treatment in larger facilities that Medicaid could not pay for before. It also creates a pilot for uninsured adults aged 21 to 64 with a substance use disorder in nine counties, including Madison and Cullman, with income up to about 20 percent of the federal poverty level [338]. The state may not claim federal money for care in those facilities until its implementation plan is approved [338]. No enrollment instructions were found as of 30 December 2026. <!-- b: B0642 -->
+
 - **Prisons.** The federal suit over conditions in the men's prisons was settled on 30 November 2026 instead of going to trial [334]. The court approved the agreement on 4 December; it takes effect on 1 January 2027, requires joint progress reports every four months and does not require an outside monitor [335]. The _Braggs_ case on prison mental health care is separate and continues. <!-- b: B0638 -->
 
 - **Elmore County prison.** A state representative said in December 2026 that Department of Corrections counsel had given April 2028 as the opening date. The Department had not confirmed the date when the report was published [336]. <!-- b: B0639 -->
@@ -274,7 +276,7 @@ Alabama's state mental health agency spent **$133.15 per resident in FY2024**, r
 <!-- section: d2-payers-other-than-the-state -->
 ### Payers other than the state
 
-- **Medicaid** is the largest single funder of ADMH-contracted care [16]. Alabama's standard federal match (FMAP) is 72.63 percent for FY2026 and 72.55 percent for FY2027 [95]; the federal government pays about 78 percent of Alabama Medicaid's $7.9 billion annual spending, and children are about half of enrollment [96]. Alabama has not expanded eligibility to low-income adults; the coverage gap is put at up to 155,000 people by Alabama Arise [36] [37]; KFF's July 2026 estimate is 86,000 uninsured adults in the gap itself and 147,000 who would become eligible if the state expanded [38]. Medicaid covers rehabilitative mental-health and substance-use services delivered by ADMH-certified providers (Admin. Code 560-X-47) [49], mobile crisis response since October 2023 [75], and, for adults aged 21–64, inpatient psychiatric care in institutions for mental disease located in Mobile and Baldwin counties under a Section 1115 waiver running to May 2027 [97]; a substance-use 1115 waiver has been pending at CMS since July 2023 [98]. Section 12 describes the CCBHC prospective-payment model now layered on top. <!-- b: B0105 -->
+- **Medicaid** is the largest single funder of ADMH-contracted care [16]. Alabama's standard federal match (FMAP) is 72.63 percent for FY2026 and 72.55 percent for FY2027 [95]; the federal government pays about 78 percent of Alabama Medicaid's $7.9 billion annual spending, and children are about half of enrollment [96]. Alabama has not expanded eligibility to low-income adults; the coverage gap is put at up to 155,000 people by Alabama Arise [36] [37]; KFF's July 2026 estimate is 86,000 uninsured adults in the gap itself and 147,000 who would become eligible if the state expanded [38]. Medicaid covers rehabilitative mental-health and substance-use services delivered by ADMH-certified providers (Admin. Code 560-X-47) [49], mobile crisis response since October 2023 [75], and, for adults aged 21–64, inpatient psychiatric care in institutions for mental disease located in Mobile and Baldwin counties under a Section 1115 waiver running to May 2027 [97]; a substance-use 1115 waiver, requested in July 2023 [98], was approved on 22 December 2026 and takes effect on 1 January 2027 [338]. Section 12 describes the CCBHC prospective-payment model now layered on top. <!-- b: B0105 -->
 
 - **Employer-sponsored insurance** covers half of Alabamians [99]; Blue Cross Blue Shield of Alabama holds 84 percent of the commercial market, and the American Medical Association ranks Alabama's commercial health-insurance market the least competitive in the nation [100]. The state has no published mental-health parity enforcement actions, according to ParityTrack's Alabama page (last modified in March 2021) [101]. <!-- b: B0106 -->
 
@@ -1285,7 +1287,7 @@ Alabama Medicaid is a fee-for-service program with no comprehensive managed-care
 
 - **Inpatient psychiatric care in institutions for mental disease** for adults aged 21–64 with serious mental illness is covered under a Section 1115 waiver running from 20 May 2022 to 19 May 2027, limited to facilities in Mobile and Baldwin counties — enrollees may use them regardless of their county of residence — with a 30-day average-stay cap [97]. <!-- b: B0444 -->
 
-- **A substance-use disorder 1115 waiver**, submitted in July 2023, remains pending at CMS [98]. <!-- b: B0445 -->
+- **A substance-use disorder 1115 waiver**, submitted in July 2023 [98], was approved on 22 December 2026. It runs from 1 January 2027 through 31 December 2031 and includes a pilot for uninsured adults in nine counties [338]. <!-- b: B0445 -->
 
 - **Twelve months of postpartum coverage** has been in effect since October 2022 [106]. Alabama Medicaid's March 2023 alert called the extension a pilot [106]; KFF's tracker of 15 July 2026 lists it as implemented under a state plan amendment approved on 13 January 2023 [191]. <!-- b: B0446 -->
 
@@ -1337,7 +1339,7 @@ Alabama's state mental health agency spent $133 per resident in FY2024, 30th of 
 
 - **The uninsured inside the model.** Crisis and follow-up for coverage-gap adults will still fall on the General Fund; the state's crisis-center line and the CCBHC rate would need to be considered together [18] [105]. <!-- synthesis --> <!-- b: B0462 -->
 
-- **Watch the SUD waiver.** Three years pending at CMS [98], it is the mechanism for Medicaid-funded residential substance-use treatment [290]. <!-- synthesis --> <!-- b: B0463 -->
+- **Follow how the substance use waiver is put in place.** It was approved in December 2026 after more than three years [98] [338] and is the mechanism for Medicaid-funded residential substance-use treatment [290]. Federal money for that care depends on approval of the state's implementation plan [338]. <!-- synthesis --> <!-- b: B0463 -->
 
 - **Use parity data.** With one carrier at 84 percent, a single market-conduct examination would describe commercial mental-health access for half the state [100] [99]. <!-- synthesis --> <!-- b: B0464 -->
 
